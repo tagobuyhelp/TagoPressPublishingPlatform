@@ -1,0 +1,10 @@
+{
+  "description": "Launch multilingual news portals, digital magazines, and SEO blogs with AI writing, translation, custom domains, and flexible plans for publishers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
